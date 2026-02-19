@@ -1,0 +1,4 @@
+voicefixer
+numpy
+soundfile
+pyyaml
